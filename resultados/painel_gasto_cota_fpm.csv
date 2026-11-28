@@ -1,0 +1,36 @@
+especificacao,variavel,coef,ep,t
+(1) Despesa corrente,cota_icms_pc_real,0.2678472626176088,0.300986046520024,0.8898992684692094
+(1) Despesa corrente,fpm_pc_real,1.030866086515136,0.16168723129078794,6.375680245653815
+(1) Despesa corrente,pib_pc_real,0.006367169793170772,0.0008664803970202041,7.34831372419647
+(1) Despesa corrente,N,3260.0,,
+(1) Despesa corrente,municipios,417.0,,
+(1) Despesa corrente,clusters,417.0,,
+(1) Despesa corrente,R2_within,0.7759464929674311,,
+"(2) Despesa corrente, erros por região imediata",cota_icms_pc_real,0.2678472626176088,0.20414258173237337,1.312059739543957
+"(2) Despesa corrente, erros por região imediata",fpm_pc_real,1.030866086515136,0.1810979860416811,5.692311157330454
+"(2) Despesa corrente, erros por região imediata",pib_pc_real,0.006367169793170772,0.000573582935451717,11.100695992910596
+"(2) Despesa corrente, erros por região imediata",N,3260.0,,
+"(2) Despesa corrente, erros por região imediata",municipios,417.0,,
+"(2) Despesa corrente, erros por região imediata",clusters,34.0,,
+"(2) Despesa corrente, erros por região imediata",R2_within,0.7759464929674311,,
+"(3) Despesa corrente, sem a cauda",cota_icms_pc_real,0.7088199190572924,0.12102112410189528,5.856993349859256
+"(3) Despesa corrente, sem a cauda",fpm_pc_real,0.9763274741321224,0.14961289575536696,6.525690644531886
+"(3) Despesa corrente, sem a cauda",pib_pc_real,0.012361774643596439,0.0028836747777731997,4.28681304108167
+"(3) Despesa corrente, sem a cauda",N,3220.0,,
+"(3) Despesa corrente, sem a cauda",municipios,412.0,,
+"(3) Despesa corrente, sem a cauda",clusters,412.0,,
+"(3) Despesa corrente, sem a cauda",R2_within,0.7945682439670144,,
+(4) Receita tributária própria,cota_icms_pc_real,0.09423413263124833,0.04226630309551838,2.2295333570643003
+(4) Receita tributária própria,fpm_pc_real,-0.023233454618539682,0.014488000522639669,-1.6036343029001092
+(4) Receita tributária própria,pib_pc_real,0.004461232226551496,0.0007226462115842215,6.173466566400947
+(4) Receita tributária própria,N,3260.0,,
+(4) Receita tributária própria,municipios,417.0,,
+(4) Receita tributária própria,clusters,417.0,,
+(4) Receita tributária própria,R2_within,0.45430411575763996,,
+"(5) Despesa corrente, valores aparados em 1%",cota_icms_pc_real,0.6897098184365296,0.09615482735806609,7.172908915619536
+"(5) Despesa corrente, valores aparados em 1%",fpm_pc_real,1.0018350332639887,0.1275234311220904,7.856085932198891
+"(5) Despesa corrente, valores aparados em 1%",pib_pc_real,0.013732133018640796,0.0026597219800448255,5.162995652052837
+"(5) Despesa corrente, valores aparados em 1%",N,3260.0,,
+"(5) Despesa corrente, valores aparados em 1%",municipios,417.0,,
+"(5) Despesa corrente, valores aparados em 1%",clusters,417.0,,
+"(5) Despesa corrente, valores aparados em 1%",R2_within,0.8111520138590241,,

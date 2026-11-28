@@ -1,0 +1,418 @@
+﻿cod_ibge,municipio,cod_regiao_imediata,regiao_imediata,cod_regiao_intermediaria,regiao_intermediaria,cod_microrregiao,microrregiao,cod_mesorregiao,mesorregiao
+2900108,Abaíra,290013,Brumado,2904,Vitória da Conquista,29023,Seabra,2906,Centro Sul Baiano
+2900207,Abaré,290024,Paulo Afonso,2909,Paulo Afonso,29005,Paulo Afonso,2902,Vale São-Franciscano da Bahia
+2900306,Acajutiba,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2900355,Adustina,290027,Cícero Dantas,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2900405,Água Fria,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2900504,Érico Cardoso,290013,Brumado,2904,Vitória da Conquista,29025,Livramento do Brumado,2906,Centro Sul Baiano
+2900603,Aiquara,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2900702,Alagoinhas,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2900801,Alcobaça,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2900900,Almadina,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2901007,Amargosa,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2901106,Amélia Rodrigues,290029,Feira de Santana,2910,Feira de Santana,29019,Catu,2905,Metropolitana de Salvador
+2901155,América Dourada,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2901205,Anagé,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2901304,Andaraí,290031,Itaberaba,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2901353,Andorinha,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2901403,Angical,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2901502,Anguera,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2901601,Antas,290027,Cícero Dantas,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2901700,Antônio Cardoso,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2901809,Antônio Gonçalves,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2901908,Aporá,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2901957,Apuarema,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2902005,Aracatu,290013,Brumado,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2902054,Araçás,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2902104,Araci,290033,Serrinha,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2902203,Aramari,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2902252,Arataca,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2902302,Aratuípe,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2902401,Aurelino Leal,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2902500,Baianópolis,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2902609,Baixa Grande,290029,Feira de Santana,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2902658,Banzaê,290025,Ribeira do Pombal,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2902708,Barra,290021,Xique-Xique ¿ Barra,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia
+2902807,Barra da Estiva,290011,Vitória da Conquista,2904,Vitória da Conquista,29023,Seabra,2906,Centro Sul Baiano
+2902906,Barra do Choça,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2903003,Barra do Mendes,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2903102,Barra do Rocha,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2903201,Barreiras,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2903235,Barro Alto,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2903276,Barrocas,290033,Serrinha,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2903300,Barro Preto,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2903409,Belmonte,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2903508,Belo Campo,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2903607,Biritinga,290033,Serrinha,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2903706,Boa Nova,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2903805,Boa Vista do Tupim,290031,Itaberaba,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2903904,Bom Jesus da Lapa,290017,Bom Jesus da Lapa,2905,Guanambi,29007,Bom Jesus da Lapa,2902,Vale São-Franciscano da Bahia
+2903953,Bom Jesus da Serra,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2904001,Boninal,290034,Seabra,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2904050,Bonito,290020,Irecê,2907,Irecê,29023,Seabra,2906,Centro Sul Baiano
+2904100,Boquira,290017,Bom Jesus da Lapa,2905,Guanambi,29022,Boquira,2906,Centro Sul Baiano
+2904209,Botuporã,290016,Guanambi,2905,Guanambi,29022,Boquira,2906,Centro Sul Baiano
+2904308,Brejões,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2904407,Brejolândia,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2904506,Brotas de Macaúbas,290021,Xique-Xique ¿ Barra,2907,Irecê,29022,Boquira,2906,Centro Sul Baiano
+2904605,Brumado,290013,Brumado,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2904704,Buerarema,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2904753,Buritirama,290021,Xique-Xique ¿ Barra,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia
+2904803,Caatiba,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2904852,Cabaceiras do Paraguaçu,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2904902,Cachoeira,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2905008,Caculé,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2905107,Caém,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2905156,Caetanos,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2905206,Caetité,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2905305,Cafarnaum,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2905404,Cairu,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2905503,Caldeirão Grande,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2905602,Camacan,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2905701,Camaçari,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2905800,Camamu,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2905909,Campo Alegre de Lourdes,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2906006,Campo Formoso,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2906105,Canápolis,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2906204,Canarana,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2906303,Canavieiras,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2906402,Candeal,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2906501,Candeias,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2906600,Candiba,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2906709,Cândido Sales,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2906808,Cansanção,290026,Euclides da Cunha,2909,Paulo Afonso,29014,Euclides da Cunha,2904,Nordeste Baiano
+2906824,Canudos,290026,Euclides da Cunha,2909,Paulo Afonso,29014,Euclides da Cunha,2904,Nordeste Baiano
+2906857,Capela do Alto Alegre,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2906873,Capim Grosso,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2906899,Caraíbas,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2906907,Caravelas,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2907004,Cardeal da Silva,290002,Alagoinhas,2901,Salvador,29018,Entre Rios,2904,Nordeste Baiano
+2907103,Carinhanha,290016,Guanambi,2905,Guanambi,29007,Bom Jesus da Lapa,2902,Vale São-Franciscano da Bahia
+2907202,Casa Nova,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2907301,Castro Alves,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2907400,Catolândia,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2907509,Catu,290001,Salvador,2901,Salvador,29019,Catu,2905,Metropolitana de Salvador
+2907558,Caturama,290013,Brumado,2904,Vitória da Conquista,29022,Boquira,2906,Centro Sul Baiano
+2907608,Central,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2907707,Chorrochó,290024,Paulo Afonso,2909,Paulo Afonso,29005,Paulo Afonso,2902,Vale São-Franciscano da Bahia
+2907806,Cícero Dantas,290027,Cícero Dantas,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2907905,Cipó,290025,Ribeira do Pombal,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2908002,Coaraci,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2908101,Cocos,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2908200,Conceição da Feira,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2908309,Conceição do Almeida,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2908408,Conceição do Coité,290032,Conceição do Coité,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2908507,Conceição do Jacuípe,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2908606,Conde,290002,Alagoinhas,2901,Salvador,29018,Entre Rios,2904,Nordeste Baiano
+2908705,Condeúba,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2908804,Contendas do Sincorá,290011,Vitória da Conquista,2904,Vitória da Conquista,29023,Seabra,2906,Centro Sul Baiano
+2908903,Coração de Maria,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2909000,Cordeiros,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2909109,Coribe,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2909208,Coronel João Sá,290028,Jeremoabo,2909,Paulo Afonso,29013,Jeremoabo,2904,Nordeste Baiano
+2909307,Correntina,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2909406,Cotegipe,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2909505,Cravolândia,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2909604,Crisópolis,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2909703,Cristópolis,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2909802,Cruz das Almas,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2909901,Curaçá,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2910008,Dário Meira,290014,Ipiaú,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2910057,Dias d'Ávila,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2910107,Dom Basílio,290013,Brumado,2904,Vitória da Conquista,29025,Livramento do Brumado,2906,Centro Sul Baiano
+2910206,Dom Macedo Costa,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2910305,Elísio Medrado,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29012,Feira de Santana,2903,Centro Norte Baiano
+2910404,Encruzilhada,290011,Vitória da Conquista,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2910503,Entre Rios,290002,Alagoinhas,2901,Salvador,29018,Entre Rios,2904,Nordeste Baiano
+2910602,Esplanada,290002,Alagoinhas,2901,Salvador,29018,Entre Rios,2904,Nordeste Baiano
+2910701,Euclides da Cunha,290026,Euclides da Cunha,2909,Paulo Afonso,29014,Euclides da Cunha,2904,Nordeste Baiano
+2910727,Eunápolis,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2910750,Fátima,290027,Cícero Dantas,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2910776,Feira da Mata,290016,Guanambi,2905,Guanambi,29007,Bom Jesus da Lapa,2902,Vale São-Franciscano da Bahia
+2910800,Feira de Santana,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2910859,Filadélfia,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2910909,Firmino Alves,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2911006,Floresta Azul,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2911105,Formosa do Rio Preto,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2911204,Gandu,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2911253,Gavião,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2911303,Gentio do Ouro,290021,Xique-Xique ¿ Barra,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2911402,Glória,290024,Paulo Afonso,2909,Paulo Afonso,29005,Paulo Afonso,2902,Vale São-Franciscano da Bahia
+2911501,Gongogi,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2911600,Governador Mangabeira,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2911659,Guajeru,290016,Guanambi,2905,Guanambi,29027,Brumado,2906,Centro Sul Baiano
+2911709,Guanambi,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2911808,Guaratinga,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2911857,Heliópolis,290027,Cícero Dantas,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2911907,Iaçu,290031,Itaberaba,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2912004,Ibiassucê,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2912103,Ibicaraí,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2912202,Ibicoara,290011,Vitória da Conquista,2904,Vitória da Conquista,29023,Seabra,2906,Centro Sul Baiano
+2912301,Ibicuí,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2912400,Ibipeba,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2912509,Ibipitanga,290017,Bom Jesus da Lapa,2905,Guanambi,29022,Boquira,2906,Centro Sul Baiano
+2912608,Ibiquera,290031,Itaberaba,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2912707,Ibirapitanga,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2912806,Ibirapuã,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2912905,Ibirataia,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2913002,Ibitiara,290034,Seabra,2910,Feira de Santana,29022,Boquira,2906,Centro Sul Baiano
+2913101,Ibititá,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2913200,Ibotirama,290021,Xique-Xique ¿ Barra,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia
+2913309,Ichu,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2913408,Igaporã,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2913457,Igrapiúna,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2913507,Iguaí,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2913606,Ilhéus,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2913705,Inhambupe,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2913804,Ipecaetá,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2913903,Ipiaú,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2914000,Ipirá,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2914109,Ipupiara,290021,Xique-Xique ¿ Barra,2907,Irecê,29022,Boquira,2906,Centro Sul Baiano
+2914208,Irajuba,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2914307,Iramaia,290011,Vitória da Conquista,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2914406,Iraquara,290034,Seabra,2910,Feira de Santana,29009,Irecê,2903,Centro Norte Baiano
+2914505,Irará,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2914604,Irecê,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2914653,Itabela,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2914703,Itaberaba,290031,Itaberaba,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2914802,Itabuna,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2914901,Itacaré,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2915007,Itaeté,290031,Itaberaba,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2915106,Itagi,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2915205,Itagibá,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2915304,Itagimirim,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2915353,Itaguaçu da Bahia,290020,Irecê,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia
+2915403,Itaju do Colônia,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2915502,Itajuípe,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2915601,Itamaraju,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2915700,Itamari,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2915809,Itambé,290011,Vitória da Conquista,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2915908,Itanagra,290001,Salvador,2901,Salvador,29019,Catu,2905,Metropolitana de Salvador
+2916005,Itanhém,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2916104,Itaparica,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29021,Salvador,2905,Metropolitana de Salvador
+2916203,Itapé,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2916302,Itapebi,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2916401,Itapetinga,290015,Itapetinga,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2916500,Itapicuru,290002,Alagoinhas,2901,Salvador,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2916609,Itapitanga,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2916708,Itaquara,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2916807,Itarantim,290015,Itapetinga,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2916856,Itatim,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29012,Feira de Santana,2903,Centro Norte Baiano
+2916906,Itiruçu,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2917003,Itiúba,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2917102,Itororó,290015,Itapetinga,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2917201,Ituaçu,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2917300,Ituberá,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2917334,Iuiu,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2917359,Jaborandi,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2917409,Jacaraci,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2917508,Jacobina,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2917607,Jaguaquara,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2917706,Jaguarari,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2917805,Jaguaripe,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2917904,Jandaíra,290002,Alagoinhas,2901,Salvador,29018,Entre Rios,2904,Nordeste Baiano
+2918001,Jequié,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2918100,Jeremoabo,290028,Jeremoabo,2909,Paulo Afonso,29013,Jeremoabo,2904,Nordeste Baiano
+2918209,Jiquiriçá,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2918308,Jitaúna,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2918357,João Dourado,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2918407,Juazeiro,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2918456,Jucuruçu,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2918506,Jussara,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2918555,Jussari,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2918605,Jussiape,290013,Brumado,2904,Vitória da Conquista,29023,Seabra,2906,Centro Sul Baiano
+2918704,Lafaiete Coutinho,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2918753,Lagoa Real,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2918803,Laje,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2918902,Lajedão,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2919009,Lajedinho,290031,Itaberaba,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2919058,Lajedo do Tabocal,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2919108,Lamarão,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2919157,Lapão,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2919207,Lauro de Freitas,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2919306,Lençóis,290034,Seabra,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2919405,Licínio de Almeida,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2919504,Livramento de Nossa Senhora,290013,Brumado,2904,Vitória da Conquista,29025,Livramento do Brumado,2906,Centro Sul Baiano
+2919553,Luís Eduardo Magalhães,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2919603,Macajuba,290029,Feira de Santana,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2919702,Macarani,290015,Itapetinga,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2919801,Macaúbas,290017,Bom Jesus da Lapa,2905,Guanambi,29022,Boquira,2906,Centro Sul Baiano
+2919900,Macururé,290024,Paulo Afonso,2909,Paulo Afonso,29005,Paulo Afonso,2902,Vale São-Franciscano da Bahia
+2919926,Madre de Deus,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2919959,Maetinga,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2920007,Maiquinique,290015,Itapetinga,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2920106,Mairi,290029,Feira de Santana,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2920205,Malhada,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2920304,Malhada de Pedras,290013,Brumado,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2920403,Manoel Vitorino,290012,Jequié,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2920452,Mansidão,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2920502,Maracás,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2920601,Maragogipe,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2920700,Maraú,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29030,Valença,2907,Sul Baiano
+2920809,Marcionílio Souza,290031,Itaberaba,2910,Feira de Santana,29024,Jequié,2906,Centro Sul Baiano
+2920908,Mascote,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2921005,Mata de São João,290001,Salvador,2901,Salvador,29019,Catu,2905,Metropolitana de Salvador
+2921054,Matina,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2921104,Medeiros Neto,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2921203,Miguel Calmon,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2921302,Milagres,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2921401,Mirangaba,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2921450,Mirante,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2921500,Monte Santo,290026,Euclides da Cunha,2909,Paulo Afonso,29014,Euclides da Cunha,2904,Nordeste Baiano
+2921609,Morpará,290021,Xique-Xique ¿ Barra,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia
+2921708,Morro do Chapéu,290020,Irecê,2907,Irecê,29010,Jacobina,2903,Centro Norte Baiano
+2921807,Mortugaba,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2921906,Mucugê,290034,Seabra,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2922003,Mucuri,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2922052,Mulungu do Morro,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2922102,Mundo Novo,290029,Feira de Santana,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2922201,Muniz Ferreira,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2922250,Muquém do São Francisco,290021,Xique-Xique ¿ Barra,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia
+2922300,Muritiba,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2922409,Mutuípe,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2922508,Nazaré,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2922607,Nilo Peçanha,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2922656,Nordestina,290032,Conceição do Coité,2910,Feira de Santana,29014,Euclides da Cunha,2904,Nordeste Baiano
+2922706,Nova Canaã,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2922730,Nova Fátima,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2922755,Nova Ibiá,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2922805,Nova Itarana,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2922854,Nova Redenção,290031,Itaberaba,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2922904,Nova Soure,290025,Ribeira do Pombal,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2923001,Nova Viçosa,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2923035,Novo Horizonte,290034,Seabra,2910,Feira de Santana,29022,Boquira,2906,Centro Sul Baiano
+2923050,Novo Triunfo,290028,Jeremoabo,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2923100,Olindina,290025,Ribeira do Pombal,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2923209,Oliveira dos Brejinhos,290021,Xique-Xique ¿ Barra,2907,Irecê,29022,Boquira,2906,Centro Sul Baiano
+2923308,Ouriçangas,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2923357,Ourolândia,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2923407,Palmas de Monte Alto,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2923506,Palmeiras,290034,Seabra,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2923605,Paramirim,290013,Brumado,2904,Vitória da Conquista,29025,Livramento do Brumado,2906,Centro Sul Baiano
+2923704,Paratinga,290017,Bom Jesus da Lapa,2905,Guanambi,29007,Bom Jesus da Lapa,2902,Vale São-Franciscano da Bahia
+2923803,Paripiranga,290027,Cícero Dantas,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2923902,Pau Brasil,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2924009,Paulo Afonso,290024,Paulo Afonso,2909,Paulo Afonso,29005,Paulo Afonso,2902,Vale São-Franciscano da Bahia
+2924058,Pé de Serra,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2924108,Pedrão,290002,Alagoinhas,2901,Salvador,29012,Feira de Santana,2903,Centro Norte Baiano
+2924207,Pedro Alexandre,290028,Jeremoabo,2909,Paulo Afonso,29013,Jeremoabo,2904,Nordeste Baiano
+2924306,Piatã,290034,Seabra,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2924405,Pilão Arcado,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2924504,Pindaí,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2924603,Pindobaçu,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2924652,Pintadas,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2924678,Piraí do Norte,290014,Ipiaú,2904,Vitória da Conquista,29030,Valença,2907,Sul Baiano
+2924702,Piripá,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2924801,Piritiba,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2924900,Planaltino,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2925006,Planalto,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2925105,Poções,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2925204,Pojuca,290001,Salvador,2901,Salvador,29019,Catu,2905,Metropolitana de Salvador
+2925253,Ponto Novo,290023,Senhor do Bonfim,2908,Juazeiro,29010,Jacobina,2903,Centro Norte Baiano
+2925303,Porto Seguro,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2925402,Potiraguá,290015,Itapetinga,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2925501,Prado,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2925600,Presidente Dutra,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2925709,Presidente Jânio Quadros,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2925758,Presidente Tancredo Neves,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2925808,Queimadas,290032,Conceição do Coité,2910,Feira de Santana,29014,Euclides da Cunha,2904,Nordeste Baiano
+2925907,Quijingue,290026,Euclides da Cunha,2909,Paulo Afonso,29014,Euclides da Cunha,2904,Nordeste Baiano
+2925931,Quixabeira,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2925956,Rafael Jambeiro,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2926004,Remanso,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2926103,Retirolândia,290032,Conceição do Coité,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2926202,Riachão das Neves,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2926301,Riachão do Jacuípe,290029,Feira de Santana,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2926400,Riacho de Santana,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2926509,Ribeira do Amparo,290025,Ribeira do Pombal,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2926608,Ribeira do Pombal,290025,Ribeira do Pombal,2909,Paulo Afonso,29015,Ribeira do Pombal,2904,Nordeste Baiano
+2926657,Ribeirão do Largo,290011,Vitória da Conquista,2904,Vitória da Conquista,29029,Itapetinga,2906,Centro Sul Baiano
+2926707,Rio de Contas,290013,Brumado,2904,Vitória da Conquista,29023,Seabra,2906,Centro Sul Baiano
+2926806,Rio do Antônio,290016,Guanambi,2905,Guanambi,29027,Brumado,2906,Centro Sul Baiano
+2926905,Rio do Pires,290013,Brumado,2904,Vitória da Conquista,29025,Livramento do Brumado,2906,Centro Sul Baiano
+2927002,Rio Real,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2927101,Rodelas,290024,Paulo Afonso,2909,Paulo Afonso,29005,Paulo Afonso,2902,Vale São-Franciscano da Bahia
+2927200,Ruy Barbosa,290031,Itaberaba,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2927309,Salinas da Margarida,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2927408,Salvador,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2927507,Santa Bárbara,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2927606,Santa Brígida,290024,Paulo Afonso,2909,Paulo Afonso,29013,Jeremoabo,2904,Nordeste Baiano
+2927705,Santa Cruz Cabrália,290009,Eunápolis - Porto Seguro,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2927804,Santa Cruz da Vitória,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2927903,Santa Inês,290012,Jequié,2904,Vitória da Conquista,29024,Jequié,2906,Centro Sul Baiano
+2928000,Santaluz,290032,Conceição do Coité,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2928059,Santa Luzia,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2928109,Santa Maria da Vitória,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2928208,Santana,290018,Barreiras,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2928307,Santanópolis,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2928406,Santa Rita de Cássia,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2928505,Santa Terezinha,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29012,Feira de Santana,2903,Centro Norte Baiano
+2928604,Santo Amaro,290001,Salvador,2901,Salvador,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2928703,Santo Antônio de Jesus,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2928802,Santo Estêvão,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2928901,São Desidério,290018,Barreiras,2906,Barreiras,29001,Barreiras,2901,Extremo Oeste Baiano
+2928950,São Domingos,290032,Conceição do Coité,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2929008,São Félix,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2929057,São Félix do Coribe,290019,Santa Maria da Vitoria,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2929107,São Felipe,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2929206,São Francisco do Conde,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2929255,São Gabriel,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2929305,São Gonçalo dos Campos,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2929354,São José da Vitória,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2929370,São José do Jacuípe,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2929404,São Miguel das Matas,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2929503,São Sebastião do Passé,290001,Salvador,2901,Salvador,29019,Catu,2905,Metropolitana de Salvador
+2929602,Sapeaçu,290004,Cruz das Almas,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2929701,Sátiro Dias,290002,Alagoinhas,2901,Salvador,29017,Alagoinhas,2904,Nordeste Baiano
+2929750,Saubara,290001,Salvador,2901,Salvador,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2929800,Saúde,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2929909,Seabra,290034,Seabra,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2930006,Sebastião Laranjeiras,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2930105,Senhor do Bonfim,290023,Senhor do Bonfim,2908,Juazeiro,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2930154,Serra do Ramalho,290017,Bom Jesus da Lapa,2905,Guanambi,29007,Bom Jesus da Lapa,2902,Vale São-Franciscano da Bahia
+2930204,Sento Sé,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2930303,Serra Dourada,290018,Barreiras,2906,Barreiras,29003,Santa Maria da Vitória,2901,Extremo Oeste Baiano
+2930402,Serra Preta,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2930501,Serrinha,290033,Serrinha,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2930600,Serrolândia,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2930709,Simões Filho,290001,Salvador,2901,Salvador,29021,Salvador,2905,Metropolitana de Salvador
+2930758,Sítio do Mato,290017,Bom Jesus da Lapa,2905,Guanambi,29007,Bom Jesus da Lapa,2902,Vale São-Franciscano da Bahia
+2930766,Sítio do Quinto,290028,Jeremoabo,2909,Paulo Afonso,29013,Jeremoabo,2904,Nordeste Baiano
+2930774,Sobradinho,290022,Juazeiro,2908,Juazeiro,29004,Juazeiro,2902,Vale São-Franciscano da Bahia
+2930808,Souto Soares,290034,Seabra,2910,Feira de Santana,29009,Irecê,2903,Centro Norte Baiano
+2930907,Tabocas do Brejo Velho,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2931004,Tanhaçu,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2931053,Tanque Novo,290016,Guanambi,2905,Guanambi,29022,Boquira,2906,Centro Sul Baiano
+2931103,Tanquinho,290029,Feira de Santana,2910,Feira de Santana,29012,Feira de Santana,2903,Centro Norte Baiano
+2931202,Taperoá,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2931301,Tapiramutá,290030,Jacobina,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2931350,Teixeira de Freitas,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2931400,Teodoro Sampaio,290002,Alagoinhas,2901,Salvador,29012,Feira de Santana,2903,Centro Norte Baiano
+2931509,Teofilândia,290033,Serrinha,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2931608,Teolândia,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2931707,Terra Nova,290001,Salvador,2901,Salvador,29019,Catu,2905,Metropolitana de Salvador
+2931806,Tremedal,290011,Vitória da Conquista,2904,Vitória da Conquista,29027,Brumado,2906,Centro Sul Baiano
+2931905,Tucano,290025,Ribeira do Pombal,2909,Paulo Afonso,29014,Euclides da Cunha,2904,Nordeste Baiano
+2932002,Uauá,290022,Juazeiro,2908,Juazeiro,29014,Euclides da Cunha,2904,Nordeste Baiano
+2932101,Ubaíra,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29024,Jequié,2906,Centro Sul Baiano
+2932200,Ubaitaba,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2932309,Ubatã,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2932408,Uibaí,290020,Irecê,2907,Irecê,29009,Irecê,2903,Centro Norte Baiano
+2932457,Umburanas,290030,Jacobina,2910,Feira de Santana,29008,Senhor do Bonfim,2903,Centro Norte Baiano
+2932507,Una,290010,Camacan,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2932606,Urandi,290016,Guanambi,2905,Guanambi,29026,Guanambi,2906,Centro Sul Baiano
+2932705,Uruçuca,290007,Ilhéus ¿ Itabuna,2903,Ilhéus ¿ Itabuna,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2932804,Utinga,290031,Itaberaba,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2932903,Valença,290005,Valença,2902,Santo Antônio de Jesus,29030,Valença,2907,Sul Baiano
+2933000,Valente,290032,Conceição do Coité,2910,Feira de Santana,29016,Serrinha,2904,Nordeste Baiano
+2933059,Várzea da Roça,290029,Feira de Santana,2910,Feira de Santana,29011,Itaberaba,2903,Centro Norte Baiano
+2933109,Várzea do Poço,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2933158,Várzea Nova,290030,Jacobina,2910,Feira de Santana,29010,Jacobina,2903,Centro Norte Baiano
+2933174,Varzedo,290003,Santo Antônio de Jesus,2902,Santo Antônio de Jesus,29020,Santo Antônio de Jesus,2905,Metropolitana de Salvador
+2933208,Vera Cruz,290006,Nazaré ¿ Maragogipe,2902,Santo Antônio de Jesus,29021,Salvador,2905,Metropolitana de Salvador
+2933257,Vereda,290008,Teixeira de Freitas,2903,Ilhéus ¿ Itabuna,29032,Porto Seguro,2907,Sul Baiano
+2933307,Vitória da Conquista,290011,Vitória da Conquista,2904,Vitória da Conquista,29028,Vitória da Conquista,2906,Centro Sul Baiano
+2933406,Wagner,290031,Itaberaba,2910,Feira de Santana,29023,Seabra,2906,Centro Sul Baiano
+2933455,Wanderley,290018,Barreiras,2906,Barreiras,29002,Cotegipe,2901,Extremo Oeste Baiano
+2933505,Wenceslau Guimarães,290014,Ipiaú,2904,Vitória da Conquista,29031,Ilhéus-Itabuna,2907,Sul Baiano
+2933604,Xique-Xique,290021,Xique-Xique ¿ Barra,2907,Irecê,29006,Barra,2902,Vale São-Franciscano da Bahia

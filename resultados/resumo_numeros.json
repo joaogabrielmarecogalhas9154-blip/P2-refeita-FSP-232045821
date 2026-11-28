@@ -1,0 +1,151 @@
+{
+ "robustez_2024": {
+  "gini_obs": 0.36389616020437043,
+  "gini_A": 0.02947063209439138,
+  "ganham_A": 347,
+  "redistribuido_pct_A": 27.566394110970432
+ },
+ "montante_2025_bi": 10.607331392689998,
+ "fora_da_simulacao_2025": [
+  "Anagé"
+ ],
+ "parcela_2024_dos_excluidos_pct": 0.08947265931199103,
+ "municipios_2025": 416,
+ "cota_pc_media": 714.5793337939857,
+ "cota_pc_mediana": 498.7778927150981,
+ "perda_total_A_bi": 2.7527898139012583,
+ "doze_maiores_perdas_pct": 77.23600013786482,
+ "perdem_mais_10pct_rc": {
+  "A": 22,
+  "B": 23,
+  "C": 21,
+  "D": 22
+ },
+ "mediana_var_rc_perdedores_A": -4.059832819365661,
+ "mediana_var_rc_ganhadores_A": 4.405368329635662,
+ "salvador": {
+  "A": {
+   "ganho_mi": 669.463066698824,
+   "pct_dos_ganhos": 24.319439984778946
+  },
+  "B": {
+   "ganho_mi": 398.4387477096769,
+   "pct_dos_ganhos": 13.563712511305853
+  },
+  "C": {
+   "ganho_mi": 578.5001167162399,
+   "pct_dos_ganhos": 21.275869175925465
+  },
+  "D": {
+   "ganho_mi": 576.4075981798832,
+   "pct_dos_ganhos": 21.122990357408124
+  }
+ },
+ "spearman_A_D": 0.9972363166001027,
+ "vif_max": 2.2622745659109187,
+ "cook_acima_4n": [
+  "Barreiras",
+  "Barrocas",
+  "Cairu",
+  "Campo Formoso",
+  "Catolândia",
+  "Conceição do Jacuípe",
+  "Correntina",
+  "Formosa do Rio Preto",
+  "Itagibá",
+  "Itatim",
+  "Jaborandi",
+  "Jaguarari",
+  "Lajedão",
+  "Lauro de Freitas",
+  "Madre de Deus",
+  "Mata de São João",
+  "Rio Real",
+  "São Desidério",
+  "São Francisco do Conde",
+  "Sento Sé"
+ ],
+ "cook_maiores": {
+  "Madre de Deus": 0.92,
+  "São Desidério": 0.87,
+  "Formosa do Rio Preto": 0.78,
+  "Jaborandi": 0.78
+ },
+ "excluidos_sem_cauda": [
+  "Correntina",
+  "Formosa do Rio Preto",
+  "Jaborandi",
+  "Madre de Deus",
+  "Riachão das Neves",
+  "São Desidério",
+  "São Francisco do Conde"
+ ],
+ "saltos_2024_2025": [
+  "Carinhanha",
+  "Conceição do Jacuípe",
+  "Entre Rios",
+  "Gentio do Ouro",
+  "Ribeira do Amparo",
+  "Várzea Nova"
+ ],
+ "robustez_sem_saltos": {
+  "gini_obs": 0.34155928073157393,
+  "gini_A": 0.029670016006305255,
+  "ganham": 347,
+  "n": 410,
+  "perdem_mais_10pct_rc": 20
+ },
+ "desvinculacao": [
+  {
+   "regra": "ICMS observado",
+   "elasticidade": 0.8049096224280139,
+   "ep_hc1": 0.042115983234544886,
+   "correlacao": 0.8145505347163291,
+   "decil_mais_rico_pct_populacao": 40.8655402709833,
+   "decil_mais_rico_pct_cota": 56.98480377303559
+  },
+  {
+   "regra": "IBS - cenário A",
+   "elasticidade": -0.03830726902765188,
+   "ep_hc1": 0.006243753747964527,
+   "correlacao": -0.26105423040041165,
+   "decil_mais_rico_pct_populacao": 40.8655402709833,
+   "decil_mais_rico_pct_cota": 39.32707094974182
+  },
+  {
+   "regra": "IBS - cenário D",
+   "elasticidade": -0.03296422499493816,
+   "ep_hc1": 0.006963483640017979,
+   "correlacao": -0.21292371824753603,
+   "decil_mais_rico_pct_populacao": 40.8655402709833,
+   "decil_mais_rico_pct_cota": 38.49115850734638
+  }
+ ],
+ "sensibilidade_montante": [
+  {
+   "fator_montante": 0.9,
+   "ganham": 334,
+   "gini_pc": 0.029530265449189796,
+   "barreiras_var_pct": -50.5664874816276,
+   "camacari_var_pct": -67.60863582028969,
+   "perdem_mais_10pct_rc": 24
+  },
+  {
+   "fator_montante": 1.0,
+   "ganham": 350,
+   "gini_pc": 0.029530265449189685,
+   "barreiras_var_pct": -45.073874979586215,
+   "camacari_var_pct": -64.00959535587745,
+   "perdem_mais_10pct_rc": 22
+  },
+  {
+   "fator_montante": 1.1,
+   "ganham": 365,
+   "gini_pc": 0.029530265449189685,
+   "barreiras_var_pct": -39.58126247754483,
+   "camacari_var_pct": -60.41055489146518,
+   "perdem_mais_10pct_rc": 21
+  }
+ ],
+ "ano_peso_maior_que_metade": 2054
+}

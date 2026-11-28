@@ -1,0 +1,8 @@
+Execução: 2026-11-25 19:42:16
+Versão do bibliometrix: 5.5.0
+Arquivo(s) lido(s): scopus_reparticao.bib
+Registros lidos por convert2df: 481
+Artigos 2016-2026 após o filtro: 481
+Artigos sobre critérios de repartição: 92
+Artigos sobre o Brasil: 39
+Brasil e critérios: 4

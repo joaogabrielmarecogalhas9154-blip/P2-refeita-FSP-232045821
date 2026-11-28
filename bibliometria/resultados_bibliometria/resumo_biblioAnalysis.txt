@@ -1,0 +1,174 @@
+
+
+MAIN INFORMATION ABOUT DATA
+
+ Timespan                              2016 : 2026 
+ Sources (Journals, Books, etc)        277 
+ Documents                             481 
+ Annual Growth Rate %                  10.9 
+ Document Average Age                  4.32 
+ Average citations per doc             8.761 
+ Average citations per year per doc    1.505 
+ References                            1 
+ 
+DOCUMENT TYPES                     
+ article      481 
+ 
+DOCUMENT CONTENTS
+ Keywords Plus (ID)                    750 
+ Author's Keywords (DE)                1324 
+ 
+AUTHORS
+ Authors                               1070 
+ Author Appearances                    1207 
+ Authors of single-authored docs       95 
+ 
+AUTHORS COLLABORATION
+ Single-authored docs                  101 
+ Documents per Author                  0.45 
+ Co-Authors per Doc                    2.51 
+ International co-authorships %        19.96 
+ 
+
+Annual Scientific Production
+
+ Year    Articles
+    2016       27
+    2017       36
+    2018       30
+    2019       39
+    2020       41
+    2021       50
+    2022       52
+    2023       45
+    2024       46
+    2025       39
+    2026       76
+
+Annual Percentage Growth Rate 10.9 
+
+
+Most Productive Authors
+
+     Authors        Articles Authors        Articles Fractionalized
+1  PARK S                  5    LEWIS BD                       2.50
+2  PORCELLI F              5    PARK S                         2.50
+3  LEE D                   4    AHMAD M                        2.00
+4  PORTO A                 4    BUETTNER T                     2.00
+5  SCHNEIDER R             4    GILLIS R                       2.00
+6  ZHANG X                 4    GORDON S                       2.00
+7  BUETTNER T              3    MALIČKÁ L                      2.00
+8  DI LIDDO G              3    MEHIRIZ K                      2.00
+9  FIORILLO F              3    TURLEY G                       2.00
+10 KHOIRUNURROFIK K        3    DI LIDDO G                     1.83
+11 KIM J                   3    KIM J                          1.83
+12 KIM Y                   3    LI Y                           1.83
+13 LEWIS BD                3    PORCELLI F                     1.83
+14 LI X                    3    PORTO A                        1.67
+15 LI Y                    3    SCHNEIDER R                    1.67
+
+
+Top manuscripts per citations
+
+                          Paper                                        DOI  TC TCperYear  NTC
+1  FAN X, 2020, LAND USE POLICY          10.1016/j.landusepol.2020.105023  170     24.29 9.72
+2  TANG T, 2017, ACCOUNT REV             10.2308/accr-51526                155     15.50 8.93
+3  DENG Y, 2019, J CLEAN PROD            10.1016/j.jclepro.2019.06.248     123     15.38 8.95
+4  WILLIAMS MJ, 2017, AM POLIT SCI REV   10.1017/S0003055417000351         105     10.50 6.05
+5  MASSUDA A, 2020, CIENC SAUDE COLETIVA 10.1590/1413-81232020254.01022020  77     11.00 4.40
+6  XU N, 2019, LAND USE POLICY           10.1016/j.landusepol.2019.05.034   71      8.88 5.17
+7  CORVALAN A, 2018, J DEV ECON          10.1016/j.jdeveco.2018.01.001      60      6.67 4.57
+8  ZHU X, 2018, GOVERNANCE               10.1111/gove.12332                 52      5.78 3.96
+9  MASAKI T, 2018, WORLD DEV             10.1016/j.worlddev.2018.01.026     50      5.56 3.81
+10 LEWIS BD, 2017, FISC STUD             10.1111/1475-5890.12080            50      5.00 2.88
+11 LEWIS BD, 2017, REG STUD              10.1080/00343404.2016.1216957      49      4.90 2.82
+12 LV B, 2020, CHINA ECON REV            10.1016/j.chieco.2019.101371       48      6.86 2.74
+13 WANG R, 2020, LAND USE POLICY         10.1016/j.landusepol.2020.104742   48      6.86 2.74
+14 KAUDER B, 2016, EUR J POLIT ECON      10.1016/j.ejpoleco.2016.09.003     46      4.18 3.38
+15 GORJI MA, 2021, WASTE MANAGE          10.1016/j.wasman.2020.10.043       43      7.17 4.89
+
+
+Corresponding Author's Countries
+
+          Country Articles   Freq SCP MCP MCP_Ratio
+1  CHINA                65 0.1706  54  11    0.1692
+2  USA                  56 0.1470  36  20    0.3571
+3  GERMANY              21 0.0551  20   1    0.0476
+4  INDONESIA            21 0.0551  19   2    0.0952
+5  ITALY                18 0.0472  13   5    0.2778
+6  BRAZIL               17 0.0446  15   2    0.1176
+7  JAPAN                12 0.0315  11   1    0.0833
+8  KOREA                12 0.0315  10   2    0.1667
+9  UNITED KINGDOM       12 0.0315   2  10    0.8333
+10 INDIA                10 0.0262   9   1    0.1000
+11 AUSTRALIA             8 0.0210   5   3    0.3750
+12 POLAND                8 0.0210   8   0    0.0000
+13 CANADA                7 0.0184   5   2    0.2857
+14 SPAIN                 7 0.0184   2   5    0.7143
+15 ARGENTINA             5 0.0131   3   2    0.4000
+
+
+SCP: Single Country Publications
+
+MCP: Multiple Country Publications
+
+
+Total Citations per Country
+
+     Country      Total Citations Average Article Citations
+1  CHINA                      982                     15.11
+2  USA                        484                      8.64
+3  UNITED KINGDOM             212                     17.67
+4  GERMANY                    187                      8.90
+5  BRAZIL                     143                      8.41
+6  ITALY                      141                      7.83
+7  INDONESIA                  115                      5.48
+8  JAPAN                       93                      7.75
+9  AUSTRALIA                   88                     11.00
+10 CHILE                       83                     20.75
+11 SPAIN                       81                     11.57
+12 INDIA                       70                      7.00
+13 CANADA                      50                      7.14
+14 SWITZERLAND                 48                      9.60
+15 IRAN                        43                     43.00
+
+
+Most Relevant Sources
+
+                          Sources        Articles
+1  INTERNATIONAL TAX AND PUBLIC FINANCE        13
+2  EUROPEAN JOURNAL OF POLITICAL ECONOMY       12
+3  LOCAL GOVERNMENT STUDIES                     9
+4  PUBLIC CHOICE                                9
+5  PUBLIC FINANCE REVIEW                        9
+6  LEX LOCALIS                                  8
+7  REGIONAL STUDIES                             8
+8  PUBLIC BUDGETING AND FINANCE                 7
+9  REGIONAL SCIENCE AND URBAN ECONOMICS         7
+10 SUSTAINABILITY (SWITZERLAND)                 7
+11 WORLD DEVELOPMENT                            7
+12 CHINA FINANCE AND ECONOMIC REVIEW            6
+13 ECONOMIES                                    5
+14 JOURNAL OF PUBLIC ECONOMICS                  5
+15 REGIONAL AND FEDERAL STUDIES                 5
+
+
+Most Relevant Keywords
+
+     Author Keywords (DE)      Articles      Keywords-Plus (ID)     Articles
+1  INTERGOVERNMENTAL TRANSFERS       91 LOCAL GOVERNMENT                  85
+2  FISCAL DECENTRALIZATION           53 FISCAL POLICY                     42
+3  INTERGOVERNMENTAL GRANTS          44 DECENTRALIZATION                  35
+4  FISCAL FEDERALISM                 42 CHINA                             33
+5  LOCAL GOVERNMENT                  34 GOVERNMENT                        25
+6  DECENTRALIZATION                  22 FEDERAL SYSTEM                    21
+7  FISCAL EQUALIZATION               16 PUBLIC SPENDING                   20
+8  FLYPAPER EFFECT                   15 INTERGOVERNMENTAL RELATIONS       17
+9  INDONESIA                         15 TAX SYSTEM                        17
+10 MUNICIPALITIES                    14 HUMAN                             16
+11 PUBLIC FINANCE                    13 INVESTMENT                        15
+12 CHINA                             12 BRAZIL                            14
+13 INTERGOVERNMENTAL TRANSFER        11 GOVERNANCE APPROACH               14
+14 LOCAL GOVERNMENTS                 11 FINANCE                           13
+15 DISTRIBUTIVE POLITICS             10 UNITED STATES                     13
+

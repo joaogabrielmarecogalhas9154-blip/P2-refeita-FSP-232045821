@@ -1,0 +1,4 @@
+regra,elasticidade,ep_hc1,correlacao,decil_mais_rico_pct_populacao,decil_mais_rico_pct_cota
+ICMS observado,0.8049,0.0421,0.8146,40.8655,56.9848
+IBS - cenário A,-0.0383,0.0062,-0.2611,40.8655,39.3271
+IBS - cenário D,-0.033,0.007,-0.2129,40.8655,38.4912

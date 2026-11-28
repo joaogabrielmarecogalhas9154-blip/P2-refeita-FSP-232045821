@@ -1,0 +1,54 @@
+{
+ "perdem_mais_50pct_por_meso": {
+  "Extremo Oeste Baiano": 7,
+  "Metropolitana de Salvador": 6,
+  "Centro Norte Baiano": 5,
+  "Sul Baiano": 3,
+  "Centro Sul Baiano": 1,
+  "Vale São-Franciscano da Bahia": 1
+ },
+ "por_meso": [
+  {
+   "mesorregiao": "Centro Norte Baiano",
+   "municipios": 80,
+   "ganham": 68,
+   "var_mediana": 69.9
+  },
+  {
+   "mesorregiao": "Centro Sul Baiano",
+   "municipios": 117,
+   "ganham": 110,
+   "var_mediana": 59.4
+  },
+  {
+   "mesorregiao": "Extremo Oeste Baiano",
+   "municipios": 24,
+   "ganham": 12,
+   "var_mediana": 7.4
+  },
+  {
+   "mesorregiao": "Metropolitana de Salvador",
+   "municipios": 38,
+   "ganham": 29,
+   "var_mediana": 54.4
+  },
+  {
+   "mesorregiao": "Nordeste Baiano",
+   "municipios": 60,
+   "ganham": 53,
+   "var_mediana": 77.0
+  },
+  {
+   "mesorregiao": "Sul Baiano",
+   "municipios": 70,
+   "ganham": 58,
+   "var_mediana": 39.7
+  },
+  {
+   "mesorregiao": "Vale São-Franciscano da Bahia",
+   "municipios": 27,
+   "ganham": 20,
+   "var_mediana": 13.0
+  }
+ ]
+}
