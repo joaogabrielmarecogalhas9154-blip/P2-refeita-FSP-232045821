@@ -6,7 +6,7 @@ Uso:  python codigo/gera_pdf.py artigo/232045821_P2_refeita_FSP.docx artigo/
 O Word é convertido em LaTeX pelo pandoc; o script troca capa, sumário,
 tabelas e figuras por versões formatadas e compila com lualatex (duas
 passadas, para o sumário). Requer pandoc >= 3 e TeX Live com LuaLaTeX (fontspec, TeX Gyre Termes,
-mathptmx, titlesec, caption, booktabs, setspace, geometry, xurl, ragged2e).
+mathptmx, titlesec, caption, booktabs, setspace, geometry, url, ragged2e).
 """
 import re, subprocess, sys, shutil
 from pathlib import Path
@@ -142,8 +142,13 @@ PRE = r"""\documentclass[12pt,a4paper]{article}
 \usepackage{amsmath,graphicx,booktabs,array,calc,setspace,xcolor,ragged2e,indentfirst}
 \usepackage[labelfont=bf,labelsep=colon,font=small,justification=centering,skip=4pt]{caption}
 \usepackage{titlesec}
-\usepackage{xurl}
+\usepackage{url}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\def\UrlBreaks{\do\/\do\-\do\.\do\_}
+\def\UrlBigBreaks{}
+\def\UrlNoBreaks{\do\:}
+\mathchardef\UrlBreakPenalty=2000
 \renewcommand{\tablename}{Tabela}
 \renewcommand{\figurename}{Figura}
 \renewcommand{\contentsname}{SUMÁRIO}

@@ -6,6 +6,7 @@ João Gabriel Maréco Galhas · Matrícula **232045821** · Prof. Lucas Oliveira
 
 - **Artigo:** [`artigo/232045821_P2_refeita_FSP.pdf`](artigo/232045821_P2_refeita_FSP.pdf). A versão editável em Word é [`artigo/232045821_P2_refeita_FSP.docx`](artigo/232045821_P2_refeita_FSP.docx), com o mesmo texto; o PDF é gerado a partir dela.
 - **Trabalho anterior:** a P2 original do autor sobre Barreiras, Camaçari e a Hungria: <https://github.com/joaogabrielmarecogalhas9154-blip/P2-FSP-232045821> (versão `1999bd0`, de 25/10/2026, corrigida pelo professor). Ela partiu da P1 de João Paulo Cortes da Cunha Dutra (241021838): <https://github.com/Jhons777/P1-Finan-as-do-Setor-Publico---Jo-o-Paulo-Cortes-Da-Cunha-Dutra-241021838>.
+- **Hungria:** os dados da Hungria coletados para a primeira P2 estão em [`dados/hungria_P2_original/`](dados/hungria_P2_original/LEIAME.md), separados e sem uso. O comando do "Refazer P2" não exige país, e nenhuma tabela, figura ou número do artigo sai dessa pasta.
 - **O que mudou em relação à P2 original e à correção:** [`documentacao/registro_alteracoes.md`](documentacao/registro_alteracoes.md) e [`documentacao/resposta_correcao.md`](documentacao/resposta_correcao.md).
 
 ## O estudo em uma frase
@@ -26,7 +27,8 @@ O artigo aplica a regra de partilha do IBS (EC 132/2023: 80% população, 10% ed
 ├── dados/
 │   ├── original/        DADOS ORIGINAIS: base tratada do trabalho anterior (Barreiras e Camaçari, 2014–2025)
 │   ├── brutos/          DADOS BRUTOS ATUALIZADOS: como baixados das fontes (Siconfi, IBGE, IMED) + log da coleta
-│   └── tratados/        DADOS TRATADOS: base municipal 2024–2025, simulação 2025, trajetória dos dois municípios
+│   ├── tratados/        DADOS TRATADOS: base municipal 2024–2025, simulação 2025, trajetória dos dois municípios
+│   └── hungria_P2_original/  dados da Hungria coletados para a primeira P2; NÃO usados nesta versão (ver LEIAME)
 ├── resultados/          tabelas (CSV), figuras e resumo dos números do artigo
 └── documentacao/        dicionário de variáveis, registro das alterações, respostas à correção e ao parecer,
                          conferência das referências e dos números

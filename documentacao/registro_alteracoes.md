@@ -12,6 +12,8 @@ Este registro compara a P2 refeita com o trabalho anterior e lista as correçõe
 
   O comando não exige um país, e por isso a Hungria saiu.
 
+- **Dados da Hungria:** os arquivos coletados para a primeira P2 (Eurostat e Banco Mundial, 2012–2025: brutos, painel tratado, indicadores, comparação com a P1, dicionário e scripts) foram copiados sem alteração para `dados/hungria_P2_original/`. Ficam apenas como registro do que foi coletado antes: não entram em nenhuma tabela, figura ou número do artigo, e nenhum script da P2 refeita os lê. A Seção 3.2 do artigo explica a exclusão.
+
 ## 2. Dados
 
 | | P2 original | P2 refeita |
@@ -45,7 +47,7 @@ Este registro compara a P2 refeita com o trabalho anterior e lista as correçõe
 |---|---|
 | Pergunta sobre a medida da dependência e o efeito flypaper em dois municípios | Pergunta sobre a regra de partilha: como a troca do valor adicionado pela população redistribui a cota-parte |
 | Regressões em painel com 20 observações (dois municípios × dez anos), erros HC1 | Simulação estática para 416 municípios em quatro cenários (A a D), Gini e Theil ponderados, p90/p10, regressões descritivas em corte transversal (MQO com HC1, MQO sem a cauda, MQO em log e regressão na mediana com bootstrap), distância de Cook e VIF |
-| Comparação com os governos locais da Hungria | Sem país (comando novo); comparação com a literatura internacional sobre fórmulas de partilha |
+| Comparação com os governos locais da Hungria | Sem país (comando novo); comparação com a literatura internacional sobre fórmulas de partilha. Os dados da Hungria coletados antes estão em `dados/hungria_P2_original/`, sem uso |
 
 ## 4. Respostas à correção do professor
 
@@ -121,3 +123,14 @@ Nenhuma conclusão muda. Os erros-padrão, a significância e as colunas (3) e (
 - **Dados ausentes no painel:**
   - Em 2016, 2017 e 2018, respectivamente 36, 12 e 18 municípios não entregaram a DCA ou declararam as transferências só de forma agregada. Ficam sem cota nesses anos.
   - A população de 2023 é a média entre o Censo 2022 e a estimativa de 2024.
+
+## 7. Revisão de 28/11/2026
+
+- **Dados da Hungria:** os arquivos da primeira P2 foram copiados para `dados/hungria_P2_original/`, com um `LEIAME.md` que diz de onde vieram e que não são usados. A Seção 3.2 do artigo passou a dizer que esses dados foram coletados, mas não entram em nenhuma tabela, figura ou número.
+- **Pontos do parecer sobre a quarta versão** (detalhes em `resposta_parecer.md`, Seção "Parecer de 28/11/2026"):
+  - o Resumo e a Introdução passaram a dizer que a relação com o gasto vai de 2016 a 2023; o Resumo ficou com 248 palavras;
+  - a Seção 4.6 passou a explicar por que o coeficiente positivo da cota sobre a receita tributária própria (0,094) não indica que a cota estimule a arrecadação;
+  - a Conclusão passou a registrar os limites da LC 53/2022 como ponto de partida para um desenho causal: a mudança atingiu todos os municípios ao mesmo tempo, por exigência da EC 108/2020, e a parcela do IMED depende dos resultados educacionais de cada município;
+  - a Tabela 3 ganhou a linha do IMED (E_i);
+  - nas referências, os endereços eletrônicos passaram a quebrar só em barras e hífens, na mesma fonte do texto.
+- O artigo passou de 41 para 42 páginas. Os 122 números conferidos continuam batendo com os scripts.

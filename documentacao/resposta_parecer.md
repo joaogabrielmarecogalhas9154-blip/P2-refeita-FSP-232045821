@@ -35,3 +35,22 @@ Cada ponto do parecer, o que foi feito e onde está no artigo.
 - `codigo/simulacao_ibs.py` (cenário D, Gini da receita corrente, regressões robustas, distância de Cook)
 - `codigo/figuras.py` (Figuras 2 a 4)
 - `resultados/tabela7_regressoes.csv` (quatro especificações) e `resultados/resumo_numeros.json` (municípios influentes, robustez)
+
+## Parecer de 28/11/2026 (quarta versão)
+
+Vários pontos desse parecer vieram da extração de texto do PDF, e não do PDF em si. Cada ponto foi conferido na página renderizada.
+
+| Ponto | Situação | O que foi feito |
+|---|---|---|
+| A. Símbolos da Equação (3); "J_it" na Tabela 3 | Sem erro no PDF | A equação mostra γ1, γ2, γ3, α_i, λ_t e u_it, e a Tabela 3 traz f_it (p. 17 e 18). Os símbolos se perdem só na extração de texto. |
+| B. Tabela 7: sinais esperados, R² da mediana, 781,0 × 781,1 | Sem erro no PDF | A coluna de sinais traz − para ln PIBpc, IND e AGRO e + para ln P. O R² da coluna (4) aparece como "–", porque a regressão na mediana não tem R². O texto não cita 781,1. |
+| C. Recorte de 2016–2023 no Resumo e na Introdução | Aceito | O Resumo diz "painel de 2016 a 2025 (gasto até 2023)". A Introdução diz que a relação com o gasto vai de 2016 a 2023, último ano com PIB municipal. |
+| D. Coeficiente de 0,094 na receita própria | Aceito | A Seção 4.6 explica que a cota segue o valor adicionado, que também move a base do ISS, que o PIB anual capta essa atividade só em parte e que o coeficiente não indica que a cota estimule a arrecadação. |
+| E. LC 53/2022 e EC 108/2020 | Aceito | A Conclusão diz que a mudança atingiu todos os municípios ao mesmo tempo, por exigência da EC 108/2020, e que a parcela do IMED depende dos resultados educacionais de cada município. |
+| Título da Seção 4.6 no sumário | Sem erro | Sumário e texto trazem o mesmo título, "Cota, FPM e gasto municipal (2016–2023)". |
+| "upo" na p. 12 | Sem erro no PDF | O texto diz "um amplo grupo de países". |
+| Decimais com ponto nas Tabelas 2, 4, 5 e 6 | Sem erro no PDF | Todas as tabelas usam vírgula decimal; a busca por números com ponto decimal no PDF não encontrou nenhum fora da numeração das seções. |
+| Tabela 8: "−45,1 −51,9 a −43,5" | Sem erro no PDF | São duas colunas: variação no cenário A (−45,1) e intervalo dos cenários B a D (−51,9 a −43,5). |
+| Figura 4 com legenda duplicada; "Bafreiras" na Figura 6 | Sem erro no PDF | A Figura 4 tem uma legenda, e a Figura 6 escreve "Barreiras". |
+| Quebras de URL nas referências | Aceito | O `gera_pdf.py` passou a usar o pacote `url`, com quebra só em barras e hífens e a mesma fonte do texto. Nenhum endereço quebra mais no meio de uma palavra ou depois de "https:". |
+| Tabela 3 sem o IMED | Aceito | Nova linha: E_i, Índice de Melhoria da Educação (IMED), ano-base 2025, soma 18 no estado, fonte SEC-BA. |
